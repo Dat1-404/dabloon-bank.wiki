@@ -1,0 +1,1 @@
+If you haven't moved anything outside the folder, just delete the folder and the zip file (if you haven't deleted it already). If you have moved it outside the folder, you may delete the program on it's own. Then, search for "dabloons.dat" and delete it. That's a file created by the program to store the data. 
